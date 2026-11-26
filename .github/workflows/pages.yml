@@ -34,6 +34,7 @@ jobs:
           node scripts/validate-exams.js exams/ai-103.js
           node scripts/validate-exams.js exams/ai-901.js
           node scripts/validate-exams.js exams/sc-900.js
+          node scripts/validate-exams.js exams/gh-300.js
         working-directory: exam-simulator
       - name: Configure Pages
         uses: actions/configure-pages@v5

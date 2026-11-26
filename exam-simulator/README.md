@@ -1,6 +1,6 @@
 # Certification Mission Control
 
-A dependency-free, reusable certification-practice engine for AB-731, AB-900, SC-500, SC-900, AI-103, and AI-901. Open `index.html` directly in a browser; no build step or web server is required. Choose an exam on the home screen before starting a practice or timed run. Each exam keeps its own saved session.
+A dependency-free, reusable certification-practice engine for AB-731, AB-900, SC-500, SC-900, AI-103, AI-901, and GH-300. Open `index.html` directly in a browser; no build step or web server is required. Choose an exam on the home screen before starting a practice or timed run. Each exam keeps its own saved session.
 
 ## Publish to GitHub Pages
 
@@ -130,6 +130,19 @@ The bank has 80 independently written items, following the [Microsoft SC-900 stu
 - 18 questions: Microsoft compliance solutions (22.5%)
 
 This matches the official ranges of 10–15%, 25–30%, 35–40%, and 20–25%. The bank is written at exam difficulty, with distractors that are close neighbours: PTA vs PHS vs AD FS, Entra roles vs Azure RBAC, sign-in risk vs user risk, NSG vs Azure Firewall vs WAF, foundational CSPM vs Defender CSPM vs workload protection, SIEM vs SOAR vs XDR, EOP vs Defender for Office 365, content explorer vs activity explorer, record vs regulatory record, Audit Standard vs Premium, and privacy principles vs responsible AI principles. The bank has 57 single-answer, 2 multi-select, 12 Yes/No, and 9 matching questions. The timed run is 60 minutes.
+
+### GH-300
+
+The bank has 40 independently written items, following the [Microsoft GH-300 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300) (skills measured as of 7 August 2026):
+
+- 7 questions: use GitHub Copilot responsibly (17.5%)
+- 11 questions: use GitHub Copilot features (27.5%)
+- 5 questions: Copilot data and architecture (12.5%)
+- 5 questions: prompt engineering and context crafting (12.5%)
+- 6 questions: developer productivity (15.0%)
+- 6 questions: privacy, content exclusions, and safeguards (15.0%)
+
+This sits within the official ranges of 15-20%, 25-30%, 10-15%, 10-15%, 10-15%, and 10-15%. It is a starter bank: 30 single-answer, 4 multi-select, 3 Yes/No, 2 matching, and 1 build-list question. The study guide does not state an exam length, so the 60-minute timed run is an assumption. GitHub Copilot changes quickly, so check product behaviour (CLI commands, content-exclusion coverage, policy names) against current GitHub Docs before relying on a rationale.
 
 For every exam, Practice mode reveals the correct answer and explanation after a single-choice answer or after **Check answer** for multi-select and build-list questions. Exam simulation reveals them during results review. The explanation panel links to that exam's Microsoft Learn outline for further study. The new SC-500 and AI-103 rationales also explain why a tempting alternative does not meet the requirement.
 
