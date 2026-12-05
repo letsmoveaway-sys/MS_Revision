@@ -99,15 +99,21 @@ The four domains fall within the guide's 20–25%, 25–30%, 20–25%, and 20–
 
 ### AI-103
 
-The bank has 75 independently written items, following the [Microsoft AI-103 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) (skills measured as of 16 April 2026):
+The bank has 80 independently written items, following the [Microsoft AI-103 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) (skills measured as of 16 April 2026):
 
-- 20 questions: plan and manage Azure AI solutions (26.7%)
-- 25 questions: generative AI and agentic solutions (33.3%)
-- 10 questions: computer vision (13.3%)
-- 10 questions: text and speech analysis (13.3%)
-- 10 questions: information extraction and grounding (13.3%)
+- 22 questions: plan and manage Azure AI solutions (27.5%)
+- 27 questions: generative AI and agentic solutions (33.75%)
+- 10 questions: computer vision (12.5%)
+- 10 questions: text and speech analysis (12.5%)
+- 11 questions: information extraction and grounding (13.75%)
 
-The five domains fall within the guide's 25–30%, 30–35%, 10–15%, 10–15%, and 10–15% ranges. Version 2.0.0 added 30 questions on deployment types (Global, Data Zone, Provisioned, Batch), Foundry RBAC roles, keyless authentication, Prompt Shields and other content safety features, version-upgrade policy and continuous evaluation, tracing and provenance, the Foundry SDK (AIProjectClient, agents, conversations), generation parameters, agent tools (Code Interpreter, Bing grounding, Azure AI Search, OpenAPI, MCP), reflection loops, multi-agent orchestration, agent evaluators, hybrid LLM and rules engines, video generation, Content Understanding pro mode, custom speech, speech translation, real-time audio, semantic ranker, skillsets and custom skills, integrated vectorization, and connecting agents to an index. Version 3.0.0 rewrote 17 of the original items to exam difficulty (speech diarization and SSML pronunciation, opinion mining, strict structured outputs vs JSON mode, function-call execution flow, chunk overlap, multi-image comparison, embedding compression, confidence-based review, approval oversight modes, and content-filter thresholds) and removed overlaps with other questions. The bank has 52 single-answer, 9 multi-select, 5 build-list, 4 Yes/No, and 5 matching questions; 11 questions share case studies. The timed run is 100 minutes.
+All five domains fall within the guide's 25–30%, 30–35%, and 10–15% ranges. Version 4.0.0 is a full rewrite at associate-exam difficulty:
+
+- 13 Python code-completion HOTSPOT items checked against current Microsoft samples: azure-ai-projects 2.x agents (create_version, PromptAgentDefinition, FileSearchTool), Responses API structured outputs and function calling, MCP tool approvals, Global Batch, Prompt Shields REST, tracing with Application Insights, Azure AI Search hybrid and semantic queries, Content Understanding analyzers and REST, Speech translation and diarisation, and image editing.
+- Three longer case studies (Fabrikam Health policy assistant, Tailwind Traders support agents, Contoso Insurance claims intake) with explicit requirements that decide the answer.
+- Close distractors, such as Data Zone Standard vs Data Zone Provisioned, Contributor vs Foundry User, json_object vs json_schema, VectorizedQuery vs VectorizableTextQuery, extract vs classify vs generate, and 1.x vs 2.x SDK calls.
+
+The bank has 52 single-answer, 2 multi-select, 6 Yes/No, and 20 matching or code-completion questions; 15 questions use case studies. The timed run is 100 minutes.
 
 ### AI-901
 
